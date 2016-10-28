@@ -56,4 +56,12 @@ API References
 
 > this method is to fetch sensor average value per minute.
 
+
+#### &nbsp; SwitchSerialDeviceMode
+
+> format: {"method": "SwitchSerialDeviceMode", "params": [sessionid, {"deviceid", "mode"}, "id": 1]
+
+> return: {"deviceid", "mode"}
+
+> mode can be AUTO or MANUAL
  
