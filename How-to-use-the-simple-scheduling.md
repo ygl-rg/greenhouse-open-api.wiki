@@ -18,3 +18,6 @@ If it is ok, a two minutes schedule will be run on every 07:00 has been set.
 Due to we need to switch on the pump from 07:00-12:00 so we need to add schedules for
 08:00, 09:00, 10:00, 11:00, 12:00 separately.
 
+
+### Caution: If the device mode is "manual", Scheduling won't work.
+
