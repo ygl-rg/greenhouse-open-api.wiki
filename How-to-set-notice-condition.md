@@ -21,7 +21,7 @@ Notice condition is used by system to detect when to trigger an range notice for
 
  NCE (short for Notice Condition Expression) might be confused first but you will feel comfortable later on.
 
- NCE is an comparison expression such as:
+ NCE is an comparison expression which consists of an input value and some operators such as:
 
 > 1. x > 1
 > 2. x <= 2
@@ -44,3 +44,36 @@ case 1: you want system trigger a notice for temperature below 40 degrees.
 > press add button
 
 > once system notice the temperature is lower than 40 degrees, It will send you an RANGE notice.
+
+case 2: you want to watch EC and make sure the EC is between 0.01 and 0.6
+
+> You can input the NCE as:
+
+> x not between [0.01, 0.6]
+
+> once system notice the EC is out of range [0.01, 0.6], a notice will be triggered.
+
+case 3: you want watch the water level and make sure it is not below 15%
+
+> You can input the NCE as:
+
+> x < 15
+
+> once system notice the water level is lower than 15%, a notice will be triggered.
+
+
+#### Support operators
+
+1. \>, \>=
+2. <, <=
+3. =
+4. between [min value, max value]
+5. not between [min value, max value]
+6. and, or such as "x>1 or x<5", "x>=1 and x<6"
+
+
+### Cautions
+
+1. the NCE must contain x (x must be lowercase) otherwise it won't work. 
+2. "or" expression is evaluated first, so If compound NCEs is used, for better human readability, use parentheses such as (x>1 and x<2) or (x between [0.1,0.2])
+  
