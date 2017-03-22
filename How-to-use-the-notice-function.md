@@ -3,6 +3,12 @@ Guide to Use Notice Function
 
 Notice Function is able to send notices to users for alerting purposes. At the moment only email alert is supported, other notice ways will be supported.
 
+Prerequisites:
+
+make sure you have a valid email address. If you don't register an email, please contact us. our email is
+
+service@roundgis.com
+
 Procedures
 
 1. Go To Set Notice Form:
