@@ -3,7 +3,7 @@ API References
 
 ### Tenant API
 
-##### &nbsp; url: http://server-url/y/a4/api/agri for http, "id" is always 1
+##### &nbsp; url: http://server-url/y/a7/api/agri for http, "id" is always 1
 
 #### &nbsp; Login
 
