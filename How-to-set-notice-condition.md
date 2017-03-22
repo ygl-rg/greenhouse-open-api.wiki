@@ -10,7 +10,7 @@ Notice condition is used by system to determine when to trigger an range notice 
 
 ![](https://cloud.githubusercontent.com/assets/13267776/24195341/53589c4a-0f34-11e7-8794-3d147ffaba4c.png)
 
-3. select sensors first and import the condition in the input box and press add.
+3. select sensors first and input the condition in the input box and press add button.
 
 4. remove notice condition is similar with adding, just select sensors and press remove button.
 
