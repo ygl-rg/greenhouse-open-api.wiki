@@ -1,4 +1,4 @@
-Notice condition is used by system to detect when to trigger an range notice for sensors.
+Notice condition is used by system to determine when to trigger an range notice for sensors.
 
 ### Procedures
 
