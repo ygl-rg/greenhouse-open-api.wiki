@@ -21,7 +21,7 @@ Notice condition is used by system to determine when to trigger an range notice 
 
  NCE (short for Notice Condition Expression) might be confused first but you will feel comfortable later on.
 
- NCE is an comparison expression which consists of an input value and some operators such as:
+ NCE is a comparison expression which consists of an input value and some operators such as:
 
 > 1. x > 1
 > 2. x <= 2
