@@ -53,7 +53,7 @@ case 2: you want to watch EC and make sure the EC is between 0.01 and 0.6
 
 > once system notice the EC is out of range [0.01, 0.6], a notice will be triggered.
 
-case 3: you want watch the water level and make sure it is not below 15%
+case 3: you want to watch the water level and make sure it is not below 15%
 
 > You can input the NCE as:
 
