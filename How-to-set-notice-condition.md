@@ -33,8 +33,14 @@ Every NCE will give us a bool value (1 for true and 0 for false)
 
 x herein is an input value from sensor. System evaluate the NCE and trigger a notice when the value is true.
 
-For example:
+#### examples:
 
-> you want system trigger a notice for temperature below 40 degrees. You can input
+case 1: you want system trigger a notice for temperature below 40 degrees.
 
-> x<40 and add.
+> You can input:
+
+> x<40
+
+> press add button
+
+> once system notice the temperature is lower than 40 degrees, It will send you an RANGE notice.
