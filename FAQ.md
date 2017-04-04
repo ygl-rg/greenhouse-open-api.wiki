@@ -9,3 +9,19 @@ System FAQ
       * [System Advantage](https://github.com/ygl-rg/greenhouse-open-api/wiki/System-Advantage)
 
 2. Installation
+      * Hardware Installation (On Site)
+        
+        We(RoundGIS) take care about the on-site installation. On-site installation consists of following steps:
+        * survey 
+        * design network topology (determine what kind of network will be applied)
+        * determine the number of used sensors
+        * start installation
+        * network configuration 
+        * system configuration
+        * final testing
+
+        On-site installation usually take a few hours.
+
+      * Software Installation
+        
+        rgy_a7 is cloud based so there is no need to install anything except a modern web browser. Modern web browser herein stands for Internet Explorer (10.0+), Firefox and Google Chrome. UIs have been carefully tested on Google Chrome. We recommend Google Chrome due to its speed and stability.
