@@ -28,3 +28,10 @@ System FAQ
 
 
 3. Usage
+      * What will happen if network is broken when switch is on?
+        
+        There are two cases:
+          1. Duration of switch on > 4 minutes. Switch will be off automatically after 4 minutes. 
+          2. Duration of switch on <= 4 minutes. Switch will be off when time is up.
+        
+        
