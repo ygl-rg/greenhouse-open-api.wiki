@@ -33,5 +33,11 @@ System FAQ
         There are two cases:
           1. Duration of switch on > 4 minutes. Switch will be off automatically after 4 minutes. 
           2. Duration of switch on <= 4 minutes. Switch will be off when time is up.
+
+        In summary: switches won't be on forever.
+
+      * Is system functional after network offline?
+
+          No, rgy_a7 requires functional network. If you do really care about it, you may consider deploy our portable rgy_a7 so that you can use it locally.
         
         
