@@ -25,3 +25,6 @@ System FAQ
       * Software Installation
         
         rgy_a7 is cloud based so there is no need to install anything except a modern web browser. Modern web browser herein stands for Internet Explorer (10.0+), Firefox and Google Chrome. UIs have been carefully tested on Google Chrome. We recommend Google Chrome due to its speed and stability.
+
+
+3. Usage
