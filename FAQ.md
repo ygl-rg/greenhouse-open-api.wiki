@@ -38,6 +38,6 @@ System FAQ
 
       * Is system functional after network offline?
 
-          No, rgy_a7 requires functional network. If you do really care about it, you may consider deploy our portable rgy_a7 so that you can use it locally.
+          No, rgy_a7 requires full functional network. If you do really care about it, you may consider deploy our portable rgy_a7 so that you can use it locally.
         
         
