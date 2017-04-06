@@ -11,7 +11,7 @@ System FAQ
 2. Installation
       * Hardware Installation (On Site)
         
-        We(RoundGIS) take care about the on-site installation. On-site installation consists of following steps:
+        We(roundgis) take care about the on-site installation. On-site installation consists of following steps:
         * survey 
         * design network topology (determine what kind of network will be applied)
         * determine the number of used sensors
